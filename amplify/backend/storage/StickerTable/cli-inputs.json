@@ -1,0 +1,10 @@
+{
+  "resourceName": "StickerTable",
+  "tableName": "StickerTable",
+  "partitionKey": {
+    "fieldName": "userName",
+    "fieldType": "string"
+  },
+  "gsi": [],
+  "triggerFunctions": []
+}

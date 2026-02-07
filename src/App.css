@@ -1,42 +1,111 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* 画面全体（背景）の設定 */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* 左右の中央 */
+  align-items: flex-start; /* 上寄せ（上が詰まりすぎないように） */
+  min-height: 100vh;
+  background-color: #f5f5f5; /* 少しグレーにすると白枠が際立ちます */
+  padding-top: 50px;       /* 上に余裕を持たせる */
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.container {
+  width: 95%;
+  max-width: 450px;        /* PCで見栄えが良いように少し広げます */
+  margin: 0 auto;          /* 左右中央寄せの鉄板設定 */
+  padding: 30px;           /* 中の余白をたっぷり取ると高級感が出ます */
+  border: 2px solid #333;
+  background-color: white;
+  box-sizing: border-box;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* 浮き出ているような影 */
+  border-radius: 8px;      /* 角を少し丸く */
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+/* 入力エリアの中央寄せ */
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* ★中身も中央に寄せる */
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* 名前ラベルと入力欄をセットにして、可能な限り横に並ばせる */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 200px;     /* ★重要：最低200pxは確保し、余れば伸びる */
+  min-width: 0;
+}
+
+.input-group label {
+  flex: 0 0 auto;
+  font-weight: bold;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.name-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 2px solid #333;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* ボタン2つをセットにして、右側に配置 */
+.button-group {
+  display: flex;
+  gap: 8px;
+  flex: 0 0 auto;       /* ボタン自体の幅を維持 */
+  margin-left: auto;    /* 右寄せにする */
+}
+
+.buttonclass {
+  padding: 10px 16px;
+  background-color: #1a5e7a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* PC：画面幅が十分な時だけ一行にする */
+/* 境界を 400px に下げて、PCブラウザでも一行になりやすくします */
+@media (min-width: 400px) {
+  .input-section {
+    flex-direction: row; 
+    align-items: center;
   }
-  to {
-    transform: rotate(360deg);
-  }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* シールエリア（ここは変更なしで綺麗です） */
+.sticker-board {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  margin-top: 20px;
 }
 
-.card {
-  padding: 2em;
+/* シールエリアの中央寄せ */
+.sticker-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  width: 100%;
+  justify-items: center;   /* ★シールを中央に */
 }
 
-.read-the-docs {
-  color: #888;
+.sticker {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  cursor: pointer;
 }
+
+.yellow { background-color: yellow; }
+.gray { background-color: #ddd; }

@@ -1,0 +1,36 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-yellowsticker-dev-3a6e1-authRole",
+      "UnauthRoleArn": "arn:aws:iam::289579813506:role/amplify-yellowsticker-dev-3a6e1-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::289579813506:role/amplify-yellowsticker-dev-3a6e1-authRole",
+      "Region": "ap-northeast-1",
+      "DeploymentBucketName": "amplify-yellowsticker-dev-3a6e1-deployment",
+      "UnauthRoleName": "amplify-yellowsticker-dev-3a6e1-unauthRole",
+      "StackName": "amplify-yellowsticker-dev-3a6e1",
+      "StackId": "arn:aws:cloudformation:ap-northeast-1:289579813506:stack/amplify-yellowsticker-dev-3a6e1/4cbf54d0-ff41-11f0-9ed8-0ed08e3ed807",
+      "AmplifyAppId": "d209fekz6tz62t"
+    },
+    "categories": {
+      "function": {
+        "yellowsticker9b828a6e": {
+          "deploymentBucketName": "amplify-yellowsticker-dev-3a6e1-deployment",
+          "s3Key": "amplify-builds/yellowsticker9b828a6e-7734683162444130696b-build.zip",
+          "storageStickertableName": "StickerTable-dev"
+        }
+      },
+      "storage": {
+        "StickerTable": {}
+      },
+      "api": {
+        "yellowstickerAPI": {}
+      },
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d209fekz6tz62t",
+          "type": "manual"
+        }
+      }
+    }
+  }
+}

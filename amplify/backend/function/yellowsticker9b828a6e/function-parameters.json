@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "storage": {
+      "StickerTable": [
+        "create",
+        "read",
+        "update",
+        "delete"
+      ]
+    }
+  },
+  "lambdaLayers": [],
+  "environmentVariableList": [
+    {
+      "cloudFormationParameterName": "storageStickertableName",
+      "environmentVariableName": "STORAGE_STICKERTABLE_NAME"
+    }
+  ]
+}
